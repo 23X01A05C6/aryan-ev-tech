@@ -1,0 +1,277 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #0a1f44;
+    color: white;
+    padding: 24px 16px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 8px 0 4px;
+    font-size: 1.5rem;
+}
+
+header p {
+    margin: 0;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto 8px;
+    border-radius: 8px;
+}
+
+/* Navigation */
+nav {
+    background: #142850;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-toggle {
+    display: block;
+    width: 100%;
+    background: #142850;
+    color: white;
+    border: none;
+    padding: 14px 16px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    text-align: left;
+}
+
+.nav-toggle:hover {
+    background: #1a3566;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+}
+
+.nav-links.open {
+    display: flex;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    background: #1a3566;
+}
+
+/* Sections */
+section {
+    padding: 32px 16px;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section h2 {
+    color: #0a1f44;
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
+
+/* Service Cards */
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    padding: 24px 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 400px;
+}
+
+.card h3 {
+    color: #0a1f44;
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    margin: 0;
+    color: #555;
+}
+
+/* Contact */
+.phone-number {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #0a1f44;
+}
+
+.whatsapp {
+    background: #25d366;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.whatsapp:hover {
+    background: #1da851;
+}
+
+/* Map */
+#map {
+    padding: 32px 16px;
+    text-align: center;
+}
+
+.map-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+}
+
+/* Support Form */
+.support-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.support-form input,
+.support-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.support-form input:focus,
+.support-form textarea:focus {
+    outline: none;
+    border-color: #0a1f44;
+    box-shadow: 0 0 0 2px rgba(10, 31, 68, 0.15);
+}
+
+.support-form button {
+    background: #0a1f44;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.support-form button:hover {
+    background: #142850;
+}
+
+#msg {
+    color: #25d366;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+/* Footer */
+footer {
+    background: #0a1f44;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.9rem;
+}
+
+/* Tablet and Desktop */
+@media (min-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1.1rem;
+    }
+
+    .logo {
+        width: 160px;
+    }
+
+    .nav-toggle {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 0;
+    }
+
+    .nav-links a {
+        border-top: none;
+        padding: 14px 20px;
+    }
+
+    section {
+        padding: 48px 24px;
+    }
+
+    section h2 {
+        font-size: 1.8rem;
+    }
+
+    .cards {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 280px;
+    }
+}
